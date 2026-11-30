@@ -285,7 +285,7 @@ classDiagram
 
 1. **Clonar o repositório:**
    ```bash
-    git clone https://github.com/OieusouNoob/SistemaCadastroVeiculos.git
+    git clone https://github.com/ErikTeixeiraFerreira/SistemaCadastroVeiculos.git
     cd SistemaCadastroVeiculos
    ```
 2. **Configurar Banco de Dados:**

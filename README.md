@@ -300,8 +300,7 @@ classDiagram
 
 ## Notas Importantes:
  
-Desenvolvido originalmente como projeto acadêmico de engenharia de software, este sistema foi expandido para demonstrar boas práticas de arquitetura em camadas, validações rigorosas de regras de negócio e persistência relacional robusta."
-Isso muda totalmente a narrativa: você passa de "aluno justificando tarefa" para "desenvolvedor orgulhoso do próprio código que resolve problemas reais
+Desenvolvido originalmente como projeto acadêmico de engenharia de software, este sistema foi expandido para demonstrar boas práticas de arquitetura em camadas, validações rigorosas de regras de negócio e persistência relacional robusta.
 
 ## ✒️ Autor
 
